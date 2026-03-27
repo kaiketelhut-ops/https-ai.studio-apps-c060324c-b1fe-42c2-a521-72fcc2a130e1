@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Georgia", serif;
+  --font-mono: "JetBrains Mono", "Roboto Mono", ui-monospace, monospace;
+}
+
+body {
+  @apply bg-[#050505] text-zinc-300;
+  font-feature-settings: "ss01", "ss02", "cv01", "cv02";
+}
